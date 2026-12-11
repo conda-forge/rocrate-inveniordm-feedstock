@@ -1,13 +1,13 @@
 {% set name = "rocrate-inveniordm" %}
-{% set version = "2.1.0" %}
+{% set version = "2.2.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/rocrate_inveniordm-{{ version }}.tar.gz
-  sha256: ae5764f70572f990f10f658891e34118c25679262868f7e693e38b7eadf03cda
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/rocrate_inveniordm-{{ version }}.tar.gz
+  sha256: 282da35982ddeddd34991ef112af84633f43981ffd8d4b2d722f3fbaafbec0bb
 
 build:
   entry_points:
